@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <form id="form">
+            <div>
+                <label for="fname"><span id="topic">First Name : </span></label>
+                <input type="text" id="fname" required><br><br>
+            </div>
+            <div>
+                <label for="lname"><span id="topic">Last Name : </span></label>
+                <input type="text" id="lname" required>
+            </div>
+            <div>
+                <br><label><span id="topic">Gender : </span></label>
+                <input type="radio" name="gen" id="male" value="Male" required><label for="male">Male</label>
+                <input type="radio" name="gen" id="female" value="Female" required><label for="female">Female</label>
+            </div>
+            <div>
+                <br><label><span id="topic">Hobby : </span></label>
+                <input type="checkbox" name="hobby[]" id="cricket" value="Cricket"><label for="cricket">Cricket</label>
+                <input type="checkbox" name="hobby[]" id="painting" value="Painting"><label for="painting">Painting</label>
+                <input type="checkbox" name="hobby[]" id="reading" value="Reading"><label for="reading">Reading</label>
+                <input type="checkbox" name="hobby[]" id="watching" value="Watching"><label for="watching">Watching</label>
+            </div>
+            <br>
+            <button type="submit">Submit</button>
+        </form>
+        <br><br><br>
+        <table border="1" id="dataTable">
+            <thead>
+                <tr>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Gender</th>
+                    <th>Hobby</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

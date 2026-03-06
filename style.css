@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background:linear-gradient(135deg,#87B6BC,#F6F09F);
+    min-height: 100vh;
+    padding: 40px 20px;
+    font-size: larger;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+form{
+    background-color:#F6F09F;
+    padding: 25px 30px;
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 50%;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: first baseline;
+}
+
+form label{
+    font-weight: 400;
+}
+
+#topic{
+    font-weight: 600;
+}
+
+form input[type="text"] {
+    width: 100%;
+    padding: 8px;   
+    font-size: 18px;      
+    margin-top: 8px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+form input[type="text"]:focus{
+    border-color: #b35656d2;
+    outline: none;
+    box-shadow: 0 0 5px rgba(103, 94, 11, 0.4);
+    
+}
+
+form input[type="radio"],
+form input[type="checkbox"] {
+    margin-right: 5px;
+    margin-left: 5px;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #b35656d2;
+    color: #ffffff;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button[type="submit"]:hover {
+    background: #b35656ef;
+    transform: translateY(-2px);
+}
+
+table {
+    width: 90%;
+    max-width: 800px;
+    border-collapse: collapse;
+    background: #F6F09F;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+thead {
+    background: #b35656ef;
+    color: white;
+}
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+table button {
+    padding: 5px 10px;
+    border: none;
+    background: #b35656db;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 700;
+    border: 1px dotted #a55a5a;
+}
+table button:hover {
+    background: #b35656;
+}
